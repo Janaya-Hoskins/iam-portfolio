@@ -1,4 +1,12 @@
-<title>Janaya Hoskins — IAM & Identity Governance Portfolio</title>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janaya Hoskins | Identity Governance and Agile IAM Delivery</title>
+<meta name="description" content="Identity governance portfolio: access certification, reconciliation, privileged access and agile IAM delivery. Certified ScrumMaster. CIAM expected January 2027.">
+<meta property="og:title" content="Janaya Hoskins | Identity Governance and Agile IAM Delivery">
+<meta property="og:description" content="Access certification, account reconciliation, privileged access and agile IAM delivery across healthcare, federal, cloud and utility environments.">
 <style>
 /* ─── DESIGN TOKENS ─────────────────────────────────────────── */
 :root {
@@ -691,7 +699,34 @@ details[open] .add-chevron { transform: rotate(180deg); }
   font-size: 11px; color: var(--muted);
   margin-top: 36px; text-align: center;
 }
+
+/* ─── ROLE FIT AND CREDENTIAL LINE ──────────────────────────── */
+.hero-creds { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 28px; }
+.hero-creds li { font-size: 13px; color: #fff; border: 1px solid rgba(186,230,253,.45); border-radius: 6px; padding: 6px 11px; }
+.hero .impact-row { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 600px) { .hero .impact-row { grid-template-columns: 1fr 1fr; } }
+.fit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+.fit-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; display: flex; flex-direction: column; }
+.fit-card h3 { font-size: 16px; line-height: 1.35; color: var(--ink); margin-bottom: 12px; }
+.fit-card ul { padding-left: 18px; font-size: 14px; line-height: 1.55; color: var(--ink); }
+.fit-card li { margin-bottom: 8px; }
+.fit-src { margin-top: auto; padding-top: 8px; font-size: 13px; color: var(--muted); }
+.fit-note { font-size: 14px; color: var(--muted); line-height: 1.6; margin-bottom: 14px; }
+.artifact-request { display: inline-block; font-size: 13px; color: var(--muted); }
+@media (max-width: 760px) {
+  .fit-grid { grid-template-columns: 1fr; }
+  .section { padding: 48px 0; }
+  .container { padding: 0 18px; }
+  .hero { padding-left: 18px; padding-right: 18px; }
+  .contact-section { padding: 48px 18px; }
+  .prof-table, .prof-table tbody, .prof-table tr, .prof-table td { display: block; width: 100%; }
+  .prof-table thead { display: none; }
+  .prof-table tr { border-bottom: 1px solid var(--border); padding: 10px 0; }
+  .prof-table td { border-bottom: 0; padding: 4px 8px; }
+}
 </style>
+</head>
+<body>
 
 <!-- ════════════════════════════════════════════════════════════ -->
 <!--  NAVIGATION                                                  -->
@@ -699,6 +734,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
 <nav class="nav">
   <div class="nav-brand">Janaya Hoskins · IAM &amp; Identity Governance</div>
   <div class="nav-links">
+    <a href="#fit">Role Fit</a>
     <a href="#controlchain">Control Chain</a>
     <a href="#evolution">Evolution</a>
     <a href="#cases">Case Studies</a>
@@ -717,11 +753,11 @@ details[open] .add-chevron { transform: rotate(180deg); }
     <div class="hero-eyebrow">Identity &amp; Access Governance Portfolio · 2026</div>
     <h1 class="hero-name">Janaya Hoskins</h1>
     <p class="hero-title">
-      Senior IAM · Identity Governance · GRC · Access Risk · Cloud Identity · CIAM<br>
+      Identity Governance · Access Certification · Agile IAM Delivery<br>
       11+ years across IT, analytics, governance, and IAM operations — Senior Analyst (Fortune 4), GS-12 IT Cybersecurity Specialist (federal), cloud enterprise IAM.
     </p>
     <div class="hero-thesis">
-      GS-12 federal PAM execution at SSA. Enterprise access certification governance at CVS Health across SailPoint IIQ, Entra ID, CyberArk, and AWS IAM. Cloud IAM investigation at AWS. SOX ITGC controls at Exelon. The through-line: I work where the compliance requirement, the IAM control, and the audit evidence all have to connect — and I own that connection end to end.
+      I run access certifications and prove the data behind them, then improve how the work gets delivered. Today that means SailPoint IdentityIQ access reviews at CVS Health. Before that: privileged access in CyberArk and Entra ID at the Social Security Administration, IAM investigations at AWS, and SOX access controls at Exelon.
     </div>
     <div class="hero-contacts">
       <div class="hero-contact">📧 <a href="mailto:amor.janaya@icloud.com">amor.janaya@icloud.com</a></div>
@@ -729,38 +765,99 @@ details[open] .add-chevron { transform: rotate(180deg); }
       <div class="hero-contact">🔗 <a href="https://linkedin.com/in/janaya-hoskins" target="_blank">linkedin.com/in/janaya-hoskins</a></div>
       <div class="hero-contact">📍 Windsor Mill, MD</div>
     </div>
+    <ul class="hero-creds" aria-label="Credentials">
+      <li>Certified ScrumMaster (CSM), active through November 2028</li>
+      <li>Certified Identity and Access Manager (CIAM), expected January 2027</li>
+      <li>M.S. Cybersecurity Technology</li>
+    </ul>
     <div class="impact-row">
       <div class="impact-card">
-        <div class="impact-num">$50M+</div>
-        <div class="impact-label">Capital portfolio supported with SOX ITGC-aligned controls</div>
-      </div>
-      <div class="impact-card">
-        <div class="impact-num">$2M+</div>
-        <div class="impact-label">Cloud fraud exposure identified through IAM investigation</div>
-      </div>
-      <div class="impact-card">
-        <div class="impact-num">$800K+</div>
-        <div class="impact-label">Fraudulent utility usage recovered annually via risk analytics</div>
-      </div>
-      <div class="impact-card">
-        <div class="impact-num">35 hrs</div>
-        <div class="impact-label">Monthly reporting automated — freed for exception investigation</div>
+        <div class="impact-num">66+</div>
+        <div class="impact-label">Applications supported through periodic access review at CVS Health</div>
       </div>
       <div class="impact-card">
         <div class="impact-num">Zero</div>
-        <div class="impact-label">Access-related audit findings across consecutive Big 4 cycles</div>
+        <div class="impact-label">Access-related audit findings on assigned CVS Health applications since March 2026</div>
       </div>
       <div class="impact-card">
-        <div class="impact-num">CIAM</div>
-        <div class="impact-label">Certified Identity and Access Manager — credentialed IAM professional</div>
+        <div class="impact-num">$2M+</div>
+        <div class="impact-label">Potential cloud fraud exposure identified through IAM investigation</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">$800K+</div>
+        <div class="impact-label">Fraudulent utility usage recovered annually through risk analytics</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-num">35 hrs</div>
+        <div class="impact-label">Monthly manual reporting removed through automation</div>
       </div>
       <div class="impact-card">
         <div class="impact-num">GS-12</div>
-        <div class="impact-label">IT Cybersecurity Specialist (INFOSEC) — dedicated federal PAM role, High Risk Public Trust</div>
+        <div class="impact-label">IT Cybersecurity Specialist in a dedicated federal privileged access role</div>
       </div>
     </div>
   </div>
 </header>
+
+<!-- ════════════════════════════════════════════════════════════ -->
+<!--  ROLE FIT                                                    -->
+<!-- ════════════════════════════════════════════════════════════ -->
+<section class="section" id="fit">
+  <div class="container">
+    <div class="section-label">Role Fit</div>
+    <h2 class="section-heading">Identity Governance With Agile Delivery</h2>
+    <div class="divider"></div>
+    <p class="section-sub">Three senior individual contributor roles my work already supports, with the evidence for each.</p>
+    <div class="fit-grid">
+      <div class="fit-card">
+        <h3>Senior Identity Governance Analyst or IAM Governance Lead</h3>
+        <ul>
+          <li>Supports periodic access reviews for 66+ applications</li>
+          <li>Reconciles accounts to source data before each campaign opens</li>
+          <li>Confirms revoked access is gone in the target system</li>
+        </ul>
+        <p class="fit-src">Case Studies 1 and 3</p>
+      </div>
+      <div class="fit-card">
+        <h3>IAM Product Owner or IAM Program Lead</h3>
+        <ul>
+          <li>Designed a 12-status delivery workflow with sprint cadence and escalation rules</li>
+          <li>Shipped an interim version in existing tools while Jira is under review</li>
+          <li>Translated 20+ business processes into traceable requirements</li>
+        </ul>
+        <p class="fit-src">Case Studies 4 and 7</p>
+      </div>
+      <div class="fit-card">
+        <h3>Senior IAM Business Systems Analyst</h3>
+        <ul>
+          <li>Writes SQL and Python to match identities and flag entitlement gaps</li>
+          <li>Validates SCIM, JDBC, REST and Active Directory connector output</li>
+          <li>Ran UAT that contributed to 35% fewer defects after release</li>
+        </ul>
+        <p class="fit-src">Case Studies 2, 3 and 7</p>
+      </div>
+    </div>
+    <div class="prof-section">
+      <h3 class="prof-section-title">Experience Across the Ten CIAM Domains</h3>
+      <p class="fit-note">My Certified Identity and Access Manager (CIAM) certification is expected in January 2027. This table shows my work experience in each of its ten domains.</p>
+      <table class="prof-table">
+        <thead><tr><th style="width:28%">Domain</th><th>Work evidence</th><th style="width:16%">Case study</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Strategy and Governance</strong></td><td>Target operating model with defined ownership, service levels and escalation</td><td>Case 4</td></tr>
+          <tr><td><strong>Program Management</strong></td><td>Self-initiated process redesign, accepted by leadership, with an interim version in use</td><td>Case 4</td></tr>
+          <tr><td><strong>Lifecycle and Transformation</strong></td><td>Joiner, mover and leaver control support across Entra ID and Active Directory</td><td>Case 5</td></tr>
+          <tr><td><strong>Access Request and Approval</strong></td><td>Application intake questionnaires; validation of just-in-time role activations in Entra PIM</td><td>Case 4, 5</td></tr>
+          <tr><td><strong>Provisioning and De-Provisioning</strong></td><td>SCIM provisioning validation and confirmation of access removal</td><td>Case 1, 3</td></tr>
+          <tr><td><strong>Enforcement</strong></td><td>Quarterly CyberArk reviews across five privileged account categories; segregation of duties checks</td><td>Case 5, 7</td></tr>
+          <tr><td><strong>Auditing and Reporting</strong></td><td>SOX evidence packages for external auditors; NIST SP 800-53 control mapping</td><td>Case 3, 5</td></tr>
+          <tr><td><strong>Access Review and Certification</strong></td><td>Campaigns run from population scoping through revocation confirmation</td><td>Case 1</td></tr>
+          <tr><td><strong>Account Reconciliation</strong></td><td>Row-level matching of application accounts to SailPoint and source records</td><td>Case 2, 3</td></tr>
+          <tr><td><strong>Tools</strong></td><td>SailPoint IdentityIQ, CyberArk, Entra ID, Active Directory, AWS IAM, Splunk, Jira</td><td>Case 1, 4, 5, 6</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
 <!-- ════════════════════════════════════════════════════════════ -->
 <!--  GRC CONTROL CHAIN                                           -->
@@ -956,7 +1053,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div class="evo-era">Oct 2021 – Oct 2024 · Exelon Corporation · AWS (separate evening role, concurrent)</div>
           <div class="evo-title">Enterprise Financial Controls, SOX Governance &amp; Cloud IAM Investigation</div>
           <div class="evo-body">
-            Exelon (daytime): SOX ITGC controls across Oracle CC&amp;B and SAP FI/CO — SoD integrity on $15M+ in billing adjustments, 35+ hours of monthly reporting automated. AWS (evenings, separate employer): 40+ concurrent IAM escalations, SCP validation, CloudTrail investigation, $2M+ in cloud fraud exposure identified.
+            Exelon (daytime): SOX ITGC controls across Oracle CC&amp;B and SAP FI/CO — SoD integrity on $15M+ in billing adjustments, 35+ hours of monthly reporting automated. AWS (evenings, separate employer): an average of 10+ escalations a day, SCP validation, CloudTrail investigation, $2M+ in cloud fraud exposure identified.
           </div>
           <div class="impact-inline" style="margin-top:12px">
             <div class="impact-inline-label">Quantified Outcomes</div>
@@ -973,7 +1070,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
       <div class="evo-item">
         <div class="evo-dot">4</div>
         <div class="evo-content">
-          <div class="evo-era">Oct 2024 – Oct 2025 · Social Security Administration · AWS (separate evening role, continuing)</div>
+          <div class="evo-era">Oct 2024 – Oct 2025 · Social Security Administration · AWS (separate evening role, through Sep 2025)</div>
           <div class="evo-title">GS-12 IT Cybersecurity Specialist — Privileged Access Management &amp; FISMA Assurance</div>
           <div class="evo-body">
             PAM was the entire function. CyberArk CPM/PSM/PTA quarterly reviews across five privileged account categories, Entra ID PIM certifications, Splunk + PTA behavioral correlation for privilege abuse investigation, NIST SP 800-53 Rev 5 AC/IA/AU/CM control mapping for ATO renewal. High Risk Public Trust designation.
@@ -987,7 +1084,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div class="evo-era">March 2026 – Present · CVS Health</div>
           <div class="evo-title">Identity Governance Operations &amp; Enterprise PAR Program Management</div>
           <div class="evo-body">
-            Senior Analyst (408-grade), CVS Health — independently responsible for C&amp;A validation and PAR campaign execution across 20+ enterprise applications spanning seven data classification tiers. Evidence packages reviewed quarterly by Big 4 auditors. Periodically backfill 409/410-level operational responsibilities during coverage needs. Proposed and had accepted a Jira-based operating model redesign now in management review.
+            Senior Analyst (408-grade), CVS Health — C&amp;A validation and PAR campaign execution supporting 66+ enterprise applications spanning seven data classification tiers. Evidence packages reviewed quarterly by Big 4 auditors. Periodically backfill 409/410-level operational responsibilities during coverage needs. Proposed and had accepted a Jira-based operating model redesign now in management review.
           </div>
         </div>
       </div>
@@ -1058,9 +1155,9 @@ details[open] .add-chevron { transform: rotate(180deg); }
             <div class="impact-inline-label">Operational Metrics</div>
             <div class="impact-inline-items">
               <div class="impact-inline-item"><strong>4 platforms</strong> — SailPoint, Entra ID, CyberArk, AWS IAM</div>
-              <div class="impact-inline-item"><strong>20+</strong> enterprise applications per PAR cycle at CVS Health</div>
+              <div class="impact-inline-item"><strong>66+</strong> enterprise applications supported at CVS Health</div>
               <div class="impact-inline-item"><strong>5</strong> privileged account categories under continuous CyberArk PAR</div>
-              <div class="impact-inline-item"><strong>Zero</strong> access-related audit findings across consecutive Big 4 cycles</div>
+              <div class="impact-inline-item"><strong>Zero</strong> access-related audit findings on assigned applications since March 2026</div>
               <div class="impact-inline-item"><strong>7</strong> data classification tiers — SOX, SOC 1/2, PCI, HITRUST, Anthem/FTC</div>
             </div>
           </div>
@@ -1114,7 +1211,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div style="margin-top:20px;padding:16px 20px;background:var(--steel-pale);border:1px solid var(--border);border-radius:var(--r);">
             <div style="font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--steel);margin-bottom:8px;">Supporting Artifact</div>
             <div style="font-size:13px;color:var(--ink);margin-bottom:10px;line-height:1.5"><strong>C&amp;A Identity Reconciliation Report</strong> — Sanitized end-to-end reconciliation: authoritative source extract (247 accounts) → SailPoint UAL comparison → 23 discrepancies classified (orphaned, population gap, entitlement mismatch, correlation failure) → root-cause investigation → pre-campaign disposition. Includes annotated SQL/Python methodology.</div>
-            <a class="artifact-view-link" href="https://claude.ai/code/artifact/b406fd7e-5cb5-4732-81b1-0e48b013d502" target="_blank" rel="noopener" style="display:inline-block">↗ View C&amp;A Reconciliation Report</a>
+            <a class="artifact-view-link" href="ca-reconciliation.html" target="_blank" rel="noopener" style="display:inline-block">↗ View C&amp;A Reconciliation Report</a>
           </div>
           <div class="impact-inline">
             <div class="impact-inline-label">Engineering Outcomes</div>
@@ -1150,7 +1247,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
 
           <div class="case-section-label">The Problem</div>
           <p class="case-text">
-            C&amp;A validation — the pre-campaign quality gate that determines PAR readiness across 20+ enterprise applications — was tracked through three weekly review meetings, a shared spreadsheet, and ad-hoc email follow-ups. The failure was structural: the tracking approach could not enforce status sequencing, trigger escalations, surface at-risk accounts before a review cycle closed, or produce an audit-ready trail of who validated what and when. Application owners engaged reactively. Leadership had no visibility until after a deadline was missed. For SOX-designated applications, that gap was a control risk.
+            C&amp;A validation — the pre-campaign quality gate that determines PAR readiness across 66+ enterprise applications — was tracked through three weekly review meetings, a shared spreadsheet, and ad-hoc email follow-ups. The failure was structural: the tracking approach could not enforce status sequencing, trigger escalations, surface at-risk accounts before a review cycle closed, or produce an audit-ready trail of who validated what and when. Application owners engaged reactively. Leadership had no visibility until after a deadline was missed. For SOX-designated applications, that gap was a control risk.
           </p>
           <div class="callout callout-steel">
             <strong>Self-initiated:</strong> Identified the control gap during standard C&amp;A operations, built the full proposal, and brought it to leadership. Also periodically backfilled 409/410-level operational responsibilities during coverage gaps.
@@ -1300,7 +1397,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div class="case-header-text">
             <div class="case-org">CVS Health · IAM Operations · March 2026 – Present</div>
             <div class="case-title">SailPoint C&amp;A Validation Program — SOX Evidence Assurance</div>
-            <div class="case-mandate">Owning completeness and accuracy validation of SailPoint IdentityIQ access data across 20+ enterprise applications, ensuring every entitlement record in a PAR campaign can withstand Big 4 audit scrutiny — across seven data classification tiers.</div>
+            <div class="case-mandate">Owning completeness and accuracy validation of SailPoint IdentityIQ access data across 66+ enterprise applications, ensuring every entitlement record in a PAR campaign can withstand Big 4 audit scrutiny — across seven data classification tiers.</div>
             <div class="case-tags">
               <span class="tag">SailPoint IIQ</span><span class="tag">SOX 404(b)</span><span class="tag">C&amp;A Validation</span><span class="tag">Big 4 Audit</span><span class="tag">HIPAA</span><span class="tag">PCI DSS v4</span><span class="tag">HITRUST</span><span class="tag">SCIM / AD</span>
             </div>
@@ -1324,8 +1421,8 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div class="impact-inline">
             <div class="impact-inline-label">Measured Outcomes</div>
             <div class="impact-inline-items">
-              <div class="impact-inline-item"><strong>Zero</strong> access-related audit findings across consecutive Big 4 cycles</div>
-              <div class="impact-inline-item"><strong>20+</strong> applications validated per PAR cycle</div>
+              <div class="impact-inline-item"><strong>Zero</strong> access-related audit findings on assigned applications since March 2026</div>
+              <div class="impact-inline-item"><strong>66+</strong> applications supported through PAR</div>
               <div class="impact-inline-item"><strong>7</strong> classification tiers maintained simultaneously</div>
             </div>
           </div>
@@ -1339,7 +1436,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div class="case-header-text">
             <div class="case-org">Amazon Web Services · Technical Customer Support Specialist · Feb 2022 – Sep 2025 (Evenings)</div>
             <div class="case-title">AWS IAM Escalation Investigation &amp; $2M+ Fraud Exposure Identification</div>
-            <div class="case-mandate">Managing 40+ concurrent AWS IAM escalations, developing the V.I.T.A.L. investigation framework, and identifying $2M+ in cloud fraud exposure through structured CloudTrail-based root-cause analysis across AWS customer environments.</div>
+            <div class="case-mandate">Investigating an average of 10+ AWS escalations a day, developing the V.I.T.A.L. investigation framework, and identifying $2M+ in cloud fraud exposure through structured CloudTrail-based root-cause analysis across AWS customer environments.</div>
             <div class="case-tags">
               <span class="tag">AWS IAM</span>
               <span class="tag">CloudTrail</span>
@@ -1356,7 +1453,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
             <div>
               <div class="case-section-label">Volume and Accountability</div>
               <p class="case-text">
-                This role ran evenings throughout my consecutive daytime positions at Exelon (2022–2024) and SSA (2024–2025) — a fully separate employer at separate hours. Each daytime engagement was its own independent role. At any given time I carried 40+ active AWS cases simultaneously, each requiring independent investigation, root-cause documentation, and remediation guidance. I was accountable for investigation quality and case closure — not just ticket routing.
+                This role ran evenings throughout my consecutive daytime positions at Exelon (through October 2024) and SSA (October 2024 to September 2025) — a fully separate employer at separate hours. Each daytime engagement was its own independent role. I handled an average of 10+ escalated cases a day, each requiring independent investigation, root-cause documentation, and remediation guidance. I was accountable for investigation quality and case closure — not just ticket routing.
               </p>
             </div>
             <div>
@@ -1367,7 +1464,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
             </div>
           </div>
           <ul class="case-bullets">
-            <li><strong>Access reviews across 40+ concurrent escalations:</strong> Users, roles, policies, trust relationships, cross-account access, SCP validation, and permission boundary analysis — evaluated against least-privilege principles and organizational policy.</li>
+            <li><strong>Access reviews within daily escalations:</strong> Users, roles, policies, trust relationships, cross-account access, SCP validation, and permission boundary analysis — evaluated against least-privilege principles and organizational policy.</li>
             <li><strong>CloudTrail-based investigation:</strong> SQL queries against CloudTrail logs to trace the specific API calls, assume-role chains, and data access events that constituted each escalation — building a complete evidentiary chain from event to identity.</li>
             <li><strong>$2M+ fraud exposure identified:</strong> Across multiple customer environments, I identified unauthorized cross-account access, compromised role assumption chains, and resource abuse patterns totaling $2M+ in cloud fraud exposure.</li>
             <li><strong>90% first-contact resolution:</strong> Investigations closed at first contact without re-escalation — a function of methodology quality, not just speed. 100% SLA compliance across the role tenure.</li>
@@ -1376,7 +1473,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
             <div class="impact-inline-label">Measured Outcomes</div>
             <div class="impact-inline-items">
               <div class="impact-inline-item"><strong>$2M+</strong> cloud fraud exposure identified</div>
-              <div class="impact-inline-item"><strong>40+</strong> concurrent cases at peak</div>
+              <div class="impact-inline-item"><strong>10+</strong> escalated cases a day on average</div>
               <div class="impact-inline-item"><strong>42%</strong> ↑ root-cause accuracy</div>
               <div class="impact-inline-item"><strong>90%</strong> first-contact resolution · <strong>100%</strong> SLA compliance</div>
             </div>
@@ -1517,12 +1614,12 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>Completeness &amp; Accuracy (C&amp;A) Validation</strong><div class="prof-evidence">SailPoint UAL reconciliation, row-level entitlement comparison, discrepancy triage</div></td>
             <td><span class="prof-badge pb-led">Led &amp; Owned</span></td>
-            <td>Daily at CVS Health — I own this process end-to-end and self-initiated the team's operating model improvement. Case Studies 1 &amp; 2.</td>
+            <td>Daily at CVS Health — I own this process end-to-end and self-initiated the team's operating model improvement. Case Studies 3 &amp; 4.</td>
           </tr>
           <tr>
             <td><strong>PAR / Certification Campaign Execution</strong><div class="prof-evidence">SailPoint IIQ, reviewer governance, SLA tracking, revocation confirmation</div></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Executing across 20+ applications monthly at CVS Health. Case Study 1.</td>
+            <td>Supporting 66+ applications at CVS Health. Case Study 1.</td>
           </tr>
           <tr>
             <td><strong>Privileged Access Reviews — CyberArk</strong><div class="prof-evidence">CPM, PSM, PTA across 5 enterprise account categories; Splunk + PTA behavioral correlation</div></td>
@@ -1532,12 +1629,12 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>Entra ID Access Reviews &amp; Certifications</strong><div class="prof-evidence">RBAC, PIM, Conditional Access, guest account lifecycle</div></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Quarterly certifications at SSA; SCIM provisioning validation at CVS Health. Cases 1 &amp; 3.</td>
+            <td>Quarterly certifications at SSA; SCIM provisioning validation at CVS Health. Case Studies 3 &amp; 5.</td>
           </tr>
           <tr>
             <td><strong>AWS IAM Access Reviews</strong><div class="prof-evidence">Users, roles, policies, cross-account access, SCP validation</div></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Access reviews across 40+ concurrent escalations at AWS. Case Study 4.</td>
+            <td>Access reviews within daily escalations at AWS. Case Study 6.</td>
           </tr>
           <tr>
             <td><strong>Joiner / Mover / Leaver Process Governance</strong><div class="prof-evidence">SailPoint IIQ, SCIM, provisioning/deprovisioning alignment</div></td>
@@ -1547,17 +1644,17 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>SoD Policy Enforcement</strong><div class="prof-evidence">SailPoint Policy Engine, financial systems (Oracle CC&amp;B, SAP FI/CO)</div></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Financial control enforcement at Exelon; SoD policy validation at CVS Health. Cases 1 &amp; 5.</td>
+            <td>Financial control enforcement at Exelon; SoD policy validation at CVS Health. Case Studies 1 &amp; 7.</td>
           </tr>
           <tr>
             <td><strong>SailPoint IdentityIQ — Engineering &amp; Administration Track</strong><div class="prof-evidence">IIQ operations at CVS (C&amp;A, PAR, connector governance) · SailPoint University training · ISP certification in progress</div></td>
             <td><span class="prof-badge pb-developing">Currently Developing</span></td>
-            <td>SailPoint IIQ is not new territory — I operate in it daily at CVS Health (C&amp;A validation, PAR campaign execution, connector drift identification, population reconciliation across 20+ applications). The engineering and administration layer — connector configuration builds, aggregation rule authoring, workflow customization, certification template construction, Safe configuration — is the active development area. Currently completing SailPoint University coursework (IdentityIQ Implementation, IIQ Administration tracks) and pursuing the SailPoint Identity Security Professional (ISP) certification. The operations knowledge is real; the engineering depth is being built intentionally.</td>
+            <td>SailPoint IIQ is not new territory — I operate in it daily at CVS Health (C&amp;A validation, PAR campaign execution, connector drift identification, population reconciliation across 66+ applications). The engineering and administration layer — connector configuration builds, aggregation rule authoring, workflow customization, certification template construction, Safe configuration — is the active development area. Currently completing SailPoint University coursework (IdentityIQ Implementation, IIQ Administration tracks) and pursuing the SailPoint Identity Security Professional (ISP) certification. The operations knowledge is real; the engineering depth is being built intentionally.</td>
           </tr>
           <tr>
             <td><strong>CyberArk Administration</strong><div class="prof-evidence">CPM, PSM, PTA, vault safe management, PTA alert triage · GS-12 dedicated PAM role</div></td>
             <td><span class="prof-badge pb-working">Supported / Collaborated</span></td>
-            <td>At SSA — a dedicated GS-12 PAM role — I operated across CPM rotation policy validation, PSM session recording review and scope governance, PTA behavioral alert triage correlated with Splunk SIEM, and vault safe/account inventory management for quarterly PAR across five privileged account categories (domain admin, service accounts, application admin, break-glass, shared privileged). Platform engineering (vault configuration builds, Conjur integration) was performed by the PAM engineering team. The operations and governance layer is where I am credentialed; platform engineering configuration is the adjacent development area.</td>
+            <td>At SSA — a dedicated GS-12 PAM role — I operated across CPM rotation policy validation, PSM session recording review and scope governance, PTA behavioral alert triage correlated with Splunk SIEM, and vault safe/account inventory management for quarterly PAR across five privileged account categories (domain admin, service accounts, application admin, break-glass, shared privileged). Platform engineering (vault configuration builds, Conjur integration) was performed by the PAM engineering team. The operations and governance layer is where my hands-on experience sits; platform engineering configuration is the adjacent development area.</td>
           </tr>
           <tr>
             <td><strong>Entra PIM Administration</strong></td>
@@ -1577,7 +1674,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>SOX 404(b) Evidence Package Assembly</strong></td>
             <td><span class="prof-badge pb-led">Led &amp; Owned</span></td>
-            <td>Evidence packages assembled and defended across quarterly SOX 404(b) cycles at CVS Health. Case Study 1.</td>
+            <td>Evidence packages assembled and defended across quarterly SOX 404(b) cycles at CVS Health. Case Study 3.</td>
           </tr>
           <tr>
             <td><strong>IAM Control Testing &amp; Deficiency Identification</strong></td>
@@ -1587,12 +1684,12 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>NIST SP 800-53 / FISMA / FedRAMP Mapping</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>AC, IA, AU, CM control family mapping for ATO documentation at SSA. Case Study 3.</td>
+            <td>AC, IA, AU, CM control family mapping for ATO documentation at SSA. Case Study 5.</td>
           </tr>
           <tr>
             <td><strong>HIPAA / PCI DSS / HITRUST Evidence Production</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Evidence production across HIPAA, PCI DSS, and HITRUST classification tiers at CVS Health. Case Study 1.</td>
+            <td>Evidence production across HIPAA, PCI DSS, and HITRUST classification tiers at CVS Health. Case Study 3.</td>
           </tr>
           <tr>
             <td><strong>Formal SOX ITGC Control Testing</strong></td>
@@ -1602,7 +1699,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>ATO / FISMA Continuous Monitoring Documentation</strong></td>
             <td><span class="prof-badge pb-supported">Supported / Collaborated</span></td>
-            <td>Contributed to SSP, POA&amp;M, and assessment documentation at SSA. System owners and ISSOs owned the ATO packages. Case Study 3.</td>
+            <td>Contributed to SSP, POA&amp;M, and assessment documentation at SSA. System owners and ISSOs owned the ATO packages. Case Study 5.</td>
           </tr>
         </tbody>
       </table>
@@ -1617,7 +1714,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>SQL for Identity Reconciliation &amp; Investigation</strong></td>
             <td><span class="prof-badge pb-led">Led &amp; Owned</span></td>
-            <td>Reconciliation scripts at CVS Health; 25+ detection rules at Exelon; CloudTrail correlation queries at AWS. All in production analytical workflows. Cases 1, 4, 5, 6.</td>
+            <td>Reconciliation scripts at CVS Health; 25+ detection rules at Exelon; CloudTrail correlation queries at AWS. All in production analytical workflows. Case Studies 2, 6 &amp; 8.</td>
           </tr>
           <tr>
             <td><strong>Python for IAM Automation &amp; Validation</strong></td>
@@ -1632,7 +1729,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>Power BI / Tableau Dashboard Design</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>15+ metric fraud risk framework at Exelon; PAR cycle dashboards and C&amp;A coverage reporting at CVS Health. Cases 1, 5, 6.</td>
+            <td>15+ metric fraud risk framework at Exelon; PAR cycle dashboards and C&amp;A coverage reporting at CVS Health. Case Studies 3 &amp; 8.</td>
           </tr>
           <tr>
             <td><strong>Production Python Applications</strong></td>
@@ -1657,12 +1754,12 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>AWS IAM Policy Analysis &amp; Investigation</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>Access reviews, SCP validation, CloudTrail evidence across 40+ concurrent cases at AWS. Case 4.</td>
+            <td>Access reviews, SCP validation, CloudTrail evidence in daily escalations at AWS. Case Study 6.</td>
           </tr>
           <tr>
             <td><strong>Microsoft Entra ID Identity Controls</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>RBAC, PIM, Conditional Access, app registrations, guest lifecycle at SSA and CVS Health. Cases 1 &amp; 3.</td>
+            <td>RBAC, PIM, Conditional Access, app registrations, guest lifecycle at SSA and CVS Health. Case Studies 1 &amp; 5.</td>
           </tr>
           <tr>
             <td><strong>AWS IAM Policy Design / Least-Privilege Engineering</strong></td>
@@ -1687,17 +1784,17 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <tr>
             <td><strong>Requirements Documentation &amp; Traceability</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>20+ processes documented at Exelon; onboarding intake questionnaires and scoping documentation at CVS Health. Case 5.</td>
+            <td>20+ processes documented at Exelon; onboarding intake questionnaires and scoping documentation at CVS Health. Case Studies 4 &amp; 7.</td>
           </tr>
           <tr>
             <td><strong>Jira Board Design &amp; Sprint Management</strong></td>
             <td><span class="prof-badge pb-led">Led &amp; Owned</span></td>
-            <td>Designed the C&amp;A Validation Board prototype and Agile operating model at CVS Health. Certified ScrumMaster. Case 2.</td>
+            <td>Designed the C&amp;A Validation Board prototype and Agile operating model at CVS Health. Certified ScrumMaster. Case Study 4.</td>
           </tr>
           <tr>
             <td><strong>UAT Planning &amp; Execution</strong></td>
             <td><span class="prof-badge pb-applied">Applied Directly</span></td>
-            <td>UAT and change-management standards at Exelon; PAR testing (equivalent to UAT) at CVS Health. Cases 1 &amp; 5.</td>
+            <td>UAT and change-management standards at Exelon; PAR testing (equivalent to UAT) at CVS Health. Case Studies 1 &amp; 7.</td>
           </tr>
           <tr>
             <td><strong>SAFe / PI Planning</strong><div class="prof-evidence">CSM credentialed · Scrum ceremonies, backlog management, sprint governance applied directly</div></td>
@@ -1735,7 +1832,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
         <div class="artifact-name">C&amp;A Identity Reconciliation Report — SailPoint UAL vs. Authoritative Data</div>
         <div class="artifact-desc">End-to-end reconciliation pipeline: authoritative HR/application extract (247 accounts) → SailPoint UAL comparison → 23 discrepancies classified (orphaned, population gap, entitlement mismatch, correlation failure) → root-cause investigation → pre-campaign disposition with action owner and campaign-launch gate. Includes annotated SQL/Python methodology and audit documentation callout.</div>
         <div class="artifact-note">⚡ Demonstrates cross-system matching, population completeness validation, entitlement discrepancy detection, and connector drift identification — exactly the C&amp;A work described in Case Study 2.</div>
-        <div><a class="artifact-view-link" href="https://claude.ai/code/artifact/b406fd7e-5cb5-4732-81b1-0e48b013d502" target="_blank" rel="noopener">↗ View Live Artifact — C&amp;A Reconciliation Report</a></div>
+        <div><a class="artifact-view-link" href="ca-reconciliation.html" target="_blank" rel="noopener">↗ View Work Sample: C&amp;A Reconciliation Report</a></div>
       </div>
 
       <!-- APP ONBOARDING — FEATURED -->
@@ -1745,7 +1842,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
         <div class="artifact-name">Application Onboarding Readiness Assessment — 72/100 Conditional</div>
         <div class="artifact-desc">Scored readiness assessment across five dimensions: identity integration, connector and aggregation, entitlement governance, certification configuration, and risk and access controls. Identifies 7 gaps — 2 critical, 3 high, 2 medium — with a prioritized remediation path. Shows understanding of what has to be true before an application is certification-ready, not just how to run a certification after configuration is complete.</div>
         <div class="artifact-note">⚡ Connector, entitlement, correlation, and governance knowledge across the full IGA onboarding lifecycle — not a post-launch checklist.</div>
-        <div><a class="artifact-view-link" href="https://claude.ai/code/artifact/f950bd14-5984-471f-acf0-5548f2bfc851" target="_blank" rel="noopener">↗ View Live Artifact — Onboarding Readiness Assessment</a></div>
+        <div><span class="artifact-request">Walkthrough available on request</span></div>
       </div>
 
       <!-- PAR RULES ENGINE — FEATURED -->
@@ -1755,7 +1852,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
         <div class="artifact-name">Access Certification Auto-Decision Rules Engine — Governance Prototype</div>
         <div class="artifact-desc">Simulates the rules engine decision logic that routes PAR certification items to auto-approve, auto-revoke, certifier queue, or ARC escalation — based on last login, account status, risk level, access type, SoD conflicts, and regulatory scope. Demonstrates governance automation thinking: which decisions should be systematized, which require human judgment, and why.</div>
         <div class="artifact-note">⚡ Prototype / governance model — demonstrates decision logic and automation thinking, not production software. Positioned as a rules engine design artifact.</div>
-        <div><a class="artifact-view-link" href="https://claude.ai/code/artifact/3a3c4ab0-42e4-4375-8faf-85cbbe083e7c" target="_blank" rel="noopener">↗ View Live Artifact — Rules Engine Prototype</a></div>
+        <div><a class="artifact-view-link" href="cert-rules-engine.html" target="_blank" rel="noopener">↗ View Work Sample: Rules Engine Prototype</a></div>
       </div>
 
       <!-- JIRA PROTOTYPE — FEATURED -->
@@ -1800,7 +1897,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           <div style="margin-top:10px;font-size:10px;color:var(--muted);">⚡ Automated: Day 5 → reminder to PAR POC &nbsp;|&nbsp; Day 7 → escalation surfaces to leadership view. Status transitions are sequenced — C&amp;A Complete cannot be set without passing prior validation gates.</div>
         </div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/297bd545-1417-4010-b8a8-c6a8b8f7b6d1" target="_blank" rel="noopener">↗ View Live Artifact — Jira Board Prototype</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -1846,7 +1943,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
           </div>
         </div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/210885d9-6f3b-4e56-b00b-dd1214b82432" target="_blank" rel="noopener">↗ View Live Artifact — Interactive Workflow</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -1857,7 +1954,7 @@ details[open] .add-chevron { transform: rotate(180deg); }
         <div class="artifact-desc">Formal proposal for a tracker-based interim process designed for immediate deployment while Jira approval is pursued. Includes current-vs-improved comparison (7 dimensions), 10-step standardized process, status definitions, sprint meeting cadence replacing 3x weekly reviews, implementation phasing, and a clean transition path to Jira when approved.</div>
         <div class="artifact-note">⚡ Submitted to leadership as a standalone proposal. Interim process elements are live. Demonstrates ability to design and document a governance operating model without waiting for tooling.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/74068464-b6bc-4165-9c76-c4f1faafe9f6" target="_blank" rel="noopener">↗ View Live Artifact — Process Improvement Plan</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -1913,7 +2010,7 @@ Evidence questions: contact [IAM POC] at [contact].
 — IAM Governance · C&amp;A Validation Program</div>
         </div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/8aba8f33-c1ba-4603-a67f-5aeb13255506" target="_blank" rel="noopener">↗ View Live Artifact — Template Builder</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -1946,7 +2043,7 @@ Evidence questions: contact [IAM POC] at [contact].
           </div>
         </div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/cbaf5b63-12b3-4359-acfa-0181fafeba2b" target="_blank" rel="noopener">↗ View Live Artifact — V.I.T.A.L. Framework</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2030,7 +2127,7 @@ ORDER BY consumption_variance_pct DESC;
           <div style="margin-top:8px;font-size:10px;color:var(--muted);">Control mapping translates platform configurations into documented evidence at the control level — not just a policy assertion. Used in SSP updates, POA&amp;M entries, and ATO renewal documentation under FISMA continuous monitoring.</div>
         </div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/847eda87-a6d6-484f-8ab9-4b01c5ad92f9" target="_blank" rel="noopener">↗ View Live Artifact — NIST 800-53 Control Mapping (23 Controls)</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2041,7 +2138,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="artifact-desc">Select connector type (AD / REST API / JDBC / Direct) and access model (Centrally / Locally / Hybrid Managed) and get a specific, pass/fail completeness and accuracy checklist for that application. Covers completeness, accuracy, evidence quality, connector-specific requirements, and access model requirements. Fails require notes before a C&amp;A Ready status can be set.</div>
         <div class="artifact-note">⚡ Operationalizes the validation logic I apply per-application — making the method auditable and consistent across all analysts.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/b943751d-15aa-49a3-bea6-705c4a93e46b" target="_blank" rel="noopener">↗ View Live Artifact — Validation Checklist Tool</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2058,7 +2155,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="artifact-desc">Quarterly privileged access review workpaper covering five privileged account categories (domain admin, service accounts, application admin, emergency break-glass, shared privileged) under FISMA continuous monitoring. Documents CyberArk CPM credential validation, PSM session recording review, and PTA behavioral anomaly findings with NIST SP 800-53 Rev 5 control citations. Produced as audit evidence for ATO renewal at SSA.</div>
         <div class="artifact-note">⚡ Federal-grade PAM assurance — every finding tied to a NIST control, every account validated at the individual level, every exception documented for FISMA auditors.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/580d0ff8-60e7-48ff-a3f0-338d4e88a0ce" target="_blank" rel="noopener">↗ View Live Artifact — SSA PAM Review Workpaper</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2070,7 +2167,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="artifact-desc">Investigation case file reconstructing a cross-account IAM escalation pattern — CloudTrail-based trace from a wildcard trust policy misconfiguration through cross-account role assumption to unauthorized resource access and attacker persistence. Demonstrates V.I.T.A.L. methodology: Validate the anomaly, Investigate the access path, Trace the complete chain, Assess severity and blast radius, Lead remediation to structural control deployment.</div>
         <div class="artifact-note">⚠ Composite reconstruction: this artifact synthesizes investigation methodology and case patterns from multiple escalations handled during the AWS role. It is not documentation of a single literal customer incident. The $2M+ portfolio-level exposure figure represents aggregate fraud identified across cases; individual case amounts are illustrative of the pattern, not verbatim records.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/ca055b7c-f750-4f01-bd9e-af952818a1ac" target="_blank" rel="noopener">↗ View Live Artifact — AWS IAM Investigation Case File</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2082,7 +2179,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="artifact-desc">Formal control testing workpaper for IAM-adjacent SOX ITGC controls governing Oracle CC&amp;B and SAP FI/CO environments. Covers three control objectives: user attribution (every financial transaction traceable to an identified individual), authorization (access role-appropriate for the transaction), and production data integrity (no uncontrolled modifications). Documents population, sampling methodology, evidence reviewed, test procedures, exceptions, and design vs. operating effectiveness conclusions.</div>
         <div class="artifact-note">⚡ Shows IAM assurance in a regulated financial environment — the format auditors actually examine, not a policy statement that controls exist.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/3009e552-9462-4496-8d37-8c94726e96e0" target="_blank" rel="noopener">↗ View Live Artifact — SOX ITGC Control Testing Workpaper</a>
+          <span class="artifact-request">Walkthrough available on request</span>
         </div>
       </div>
 
@@ -2093,7 +2190,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="artifact-name">SoD Conflict Matrix &amp; Role Risk Analyzer</div>
         <div class="artifact-desc">Interactive matrix of role-pair conflicts across 13 enterprise roles — prohibited, mitigating control, and compatible combinations with real-world fraud scenarios, NIST 800-53 control citations, and IGA Platform enforcement actions. Includes a live Role Risk Scorer that calculates a 0–100 risk score and conflict inventory as you select role combinations.</div>
         <div>
-          <a class="artifact-view-link" href="https://claude.ai/code/artifact/0d0aa8e4-617a-465a-a8b8-63b722e01bf6" target="_blank" rel="noopener">↗ View Live Artifact — SoD Matrix</a>
+          <a class="artifact-view-link" href="sod-matrix.html" target="_blank" rel="noopener">↗ View Work Sample: SoD Matrix</a>
         </div>
       </div>
 
@@ -2137,14 +2234,9 @@ ORDER BY consumption_variance_pct DESC;
             <div class="learn-item-applied">Applied: Programming background enables SQL, Python, and PowerShell automation work across all roles.</div>
           </div>
           <div class="learn-item">
-            <div class="learn-item-title">Certified Identity and Access Manager (CIAM)</div>
-            <div class="learn-item-meta">Credential Earned · Active</div>
-            <div class="learn-item-applied">Applied: Validates IAM governance, access lifecycle, identity risk, and access certification program management — directly aligned with C&amp;A validation, PAR operations, and enterprise IGA work at CVS Health and SSA. Distinguishes this profile from analyst-only backgrounds.</div>
-          </div>
-          <div class="learn-item">
             <div class="learn-item-title">Certified ScrumMaster (CSM)</div>
-            <div class="learn-item-meta">Scrum Alliance · Active · Renewing 2026</div>
-            <div class="learn-item-applied">Applied: Designed the Agile/Scrum operating model for C&amp;A validation at CVS Health (Case Study 2).</div>
+            <div class="learn-item-meta">Scrum Alliance · Active through November 2028</div>
+            <div class="learn-item-applied">Applied: Designed the Agile/Scrum operating model for C&amp;A validation at CVS Health (Case Study 4).</div>
           </div>
           <div class="learn-item">
             <div class="learn-item-title">SOC Operations Analyst I (SOCOA I)</div>
@@ -2164,14 +2256,14 @@ ORDER BY consumption_variance_pct DESC;
         <div class="learn-col-hdr lch-pursuing">📖 Currently Pursuing</div>
         <div class="learn-col-body">
           <div class="learn-item">
-            <div class="learn-item-title">Microsoft Identity and Access Administrator Associate</div>
-            <div class="learn-item-meta">Microsoft SC-300 · Active Preparation · In Progress · Target Q4 2026</div>
-            <div class="learn-item-applied">Most immediately credible certification for this profile — validates Entra ID, PIM, Conditional Access, access reviews, entitlement management, and identity governance work already documented in Case Studies 1 and 3.</div>
+            <div class="learn-item-title">Certified Identity and Access Manager (CIAM)</div>
+            <div class="learn-item-meta">Identity Management Institute · Expected January 2027</div>
+            <div class="learn-item-applied">Vendor-neutral identity and access management certification covering ten domains, from governance through account reconciliation. The Role Fit section maps my experience to each one.</div>
           </div>
           <div class="learn-item">
             <div class="learn-item-title">SailPoint Identity Security Professional</div>
             <div class="learn-item-meta">SailPoint · Active Training Track · In Progress</div>
-            <div class="learn-item-applied">Directly validates SailPoint IIQ C&amp;A, PAR, connector governance, and access certification work at CVS Health (Case Studies 1 &amp; 2). Knowledge credential pathway — distinct from the experience-based Engineer credential.</div>
+            <div class="learn-item-applied">Directly validates SailPoint IIQ C&amp;A, PAR, connector governance, and access certification work at CVS Health (Case Studies 1 &amp; 3). Knowledge credential pathway — distinct from the experience-based Engineer credential.</div>
           </div>
           <div class="learn-item">
             <div class="learn-item-title">CISA — Certified Information Systems Auditor</div>
@@ -2304,19 +2396,11 @@ ORDER BY consumption_variance_pct DESC;
       <div class="cert-roadmap-body">
         <div class="cert-row">
           <div>
-            <div class="cert-name">Certified Identity and Access Manager (CIAM) ✅</div>
-            <div class="cert-why">Validates IAM governance, access lifecycle management, identity risk, and access certification program management — directly aligned with C&amp;A validation, PAR operations, and enterprise IGA work across CVS Health, SSA, and AWS. This credential distinguishes an IAM governance practitioner from a tool-operator or compliance-adjacent background.</div>
+            <div class="cert-name">Certified Identity and Access Manager (CIAM)</div>
+            <div class="cert-why">Covers IAM governance, lifecycle, access requests, provisioning, enforcement, auditing, access certification, reconciliation and tools. Supports identity governance, IAM product ownership and IAM systems analysis roles.</div>
           </div>
-          <div class="cert-why" style="color:var(--green)">Earned · Active</div>
-          <div><span class="cert-priority" style="background:#DCFCE7;color:#15803D;border:1px solid #86EFAC;font-size:10px;font-weight:800;padding:3px 8px;border-radius:12px;white-space:nowrap">✅ Completed</span></div>
-        </div>
-        <div class="cert-row">
-          <div>
-            <div class="cert-name">Microsoft Identity and Access Administrator Associate (SC-300)</div>
-            <div class="cert-why">Validates Entra ID, PIM, Conditional Access, access reviews, entitlement management, and identity governance — all documented in existing case studies. Strongest immediate credential for IAM administrator, cloud identity analyst, and Zero Trust roles.</div>
-          </div>
-          <div class="cert-why" style="color:var(--muted)">Active Preparation · Target Q4 2026</div>
-          <div><span class="cert-priority cp-immediate">Immediate Priority</span></div>
+          <div class="cert-why" style="color:var(--muted)">Expected January 2027</div>
+          <div><span class="cert-priority cp-immediate">Current Focus</span></div>
         </div>
         <div class="cert-row">
           <div>
@@ -2346,7 +2430,7 @@ ORDER BY consumption_variance_pct DESC;
 <div class="contact-section" id="contact">
   <div class="contact-inner">
     <h2 class="contact-heading">Contact</h2>
-    <p class="contact-sub">Available for IAM, identity governance, GRC, access risk, and engineering roles. Open to federal contractor, enterprise, and consulting environments.</p>
+    <p class="contact-sub">Open to senior individual contributor roles in identity governance, IAM product ownership and IAM systems analysis. Open to federal contractor, enterprise, and consulting environments.</p>
     <div class="contact-grid">
       <div class="contact-card">
         <div class="contact-card-label">Email</div>
@@ -2368,3 +2452,5 @@ ORDER BY consumption_variance_pct DESC;
     <p class="footer-note">All case study content is sanitized. No client-identifiable data is disclosed.</p>
   </div>
 </div>
+</body>
+</html>
