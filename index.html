@@ -705,9 +705,9 @@ details[open] .add-chevron { transform: rotate(180deg); }
 .hero-creds li { font-size: 13px; color: #fff; border: 1px solid rgba(186,230,253,.45); border-radius: 6px; padding: 6px 11px; }
 .hero .impact-row { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 600px) { .hero .impact-row { grid-template-columns: 1fr 1fr; } }
-.fit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 40px; }
+.fit-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-bottom: 40px; }
 .fit-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 20px; display: flex; flex-direction: column; }
-.fit-card h3 { font-size: 16px; line-height: 1.35; color: var(--ink); margin-bottom: 12px; }
+.fit-card h4 { font-size: 16px; line-height: 1.35; color: var(--ink); margin-bottom: 12px; }
 .fit-card ul { padding-left: 18px; font-size: 14px; line-height: 1.55; color: var(--ink); }
 .fit-card li { margin-bottom: 8px; }
 .fit-src { margin-top: auto; padding-top: 8px; font-size: 13px; color: var(--muted); }
@@ -805,36 +805,50 @@ details[open] .add-chevron { transform: rotate(180deg); }
 <section class="section" id="fit">
   <div class="container">
     <div class="section-label">Role Fit</div>
-    <h2 class="section-heading">Identity Governance With Agile Delivery</h2>
+    <h2 class="section-heading">Where My Experience Fits</h2>
     <div class="divider"></div>
-    <p class="section-sub">Three senior individual contributor roles my work already supports, with the evidence for each.</p>
+    <p class="section-sub">Senior individual contributor roles in identity governance and compliance, with the work behind each one.</p>
+    <h3 class="prof-section-title">Core Roles</h3>
     <div class="fit-grid">
       <div class="fit-card">
-        <h3>Senior Identity Governance Analyst or IAM Governance Lead</h3>
+        <h4>Senior Identity Governance Analyst</h4>
         <ul>
-          <li>Supports periodic access reviews for 66+ applications</li>
-          <li>Reconciles accounts to source data before each campaign opens</li>
+          <li>Supports governance for 66+ applications in SailPoint IdentityIQ</li>
+          <li>Reconciles accounts and entitlements to source data before each review opens</li>
+          <li>Redesigned the validation process, with service levels and escalation rules</li>
+        </ul>
+        <p class="fit-src">Case Studies 1, 2 and 4</p>
+      </div>
+      <div class="fit-card">
+        <h4>Senior IAM Business Systems Analyst</h4>
+        <ul>
+          <li>Turned 20+ business processes into traceable requirements</li>
+          <li>Validates SCIM, JDBC, REST and Active Directory connector output</li>
+          <li>Designed a Jira workflow and sprint cadence as a Certified ScrumMaster</li>
+          <li>Ran UAT that contributed to 35% fewer defects after release</li>
+        </ul>
+        <p class="fit-src">Case Studies 3, 4 and 7</p>
+      </div>
+    </div>
+    <h3 class="prof-section-title">CIAM-Aligned Roles in IAM and GRC</h3>
+    <div class="fit-grid">
+      <div class="fit-card">
+        <h4>Senior IAM Analyst, User Access Reviews</h4>
+        <ul>
+          <li>Runs review campaigns from population scoping through reviewer decisions</li>
+          <li>Escalates overdue reviews on a set schedule</li>
           <li>Confirms revoked access is gone in the target system</li>
         </ul>
         <p class="fit-src">Case Studies 1 and 3</p>
       </div>
       <div class="fit-card">
-        <h3>IAM Product Owner or IAM Program Lead</h3>
+        <h4>Senior IAM Compliance and Risk Analyst</h4>
         <ul>
-          <li>Designed a 12-status delivery workflow with sprint cadence and escalation rules</li>
-          <li>Shipped an interim version in existing tools while Jira is under review</li>
-          <li>Translated 20+ business processes into traceable requirements</li>
+          <li>Assembles access evidence for SOX, HIPAA, PCI DSS and HITRUST reviews</li>
+          <li>Mapped IAM and privileged access controls to NIST SP 800-53</li>
+          <li>Classifies exceptions and documents risk, compensating controls and remediation dates</li>
         </ul>
-        <p class="fit-src">Case Studies 4 and 7</p>
-      </div>
-      <div class="fit-card">
-        <h3>Senior IAM Business Systems Analyst</h3>
-        <ul>
-          <li>Writes SQL and Python to match identities and flag entitlement gaps</li>
-          <li>Validates SCIM, JDBC, REST and Active Directory connector output</li>
-          <li>Ran UAT that contributed to 35% fewer defects after release</li>
-        </ul>
-        <p class="fit-src">Case Studies 2, 3 and 7</p>
+        <p class="fit-src">Case Studies 3 and 5</p>
       </div>
     </div>
     <div class="prof-section">
@@ -2397,7 +2411,7 @@ ORDER BY consumption_variance_pct DESC;
         <div class="cert-row">
           <div>
             <div class="cert-name">Certified Identity and Access Manager (CIAM)</div>
-            <div class="cert-why">Covers IAM governance, lifecycle, access requests, provisioning, enforcement, auditing, access certification, reconciliation and tools. Supports identity governance, IAM product ownership and IAM systems analysis roles.</div>
+            <div class="cert-why">Covers IAM governance, lifecycle, access requests, provisioning, enforcement, auditing, access certification, reconciliation and tools. Supports user access review, identity governance and IAM compliance and risk roles.</div>
           </div>
           <div class="cert-why" style="color:var(--muted)">Expected January 2027</div>
           <div><span class="cert-priority cp-immediate">Current Focus</span></div>
@@ -2430,7 +2444,7 @@ ORDER BY consumption_variance_pct DESC;
 <div class="contact-section" id="contact">
   <div class="contact-inner">
     <h2 class="contact-heading">Contact</h2>
-    <p class="contact-sub">Open to senior individual contributor roles in identity governance, IAM product ownership and IAM systems analysis. Open to federal contractor, enterprise, and consulting environments.</p>
+    <p class="contact-sub">Open to senior individual contributor roles in identity governance, user access reviews, IAM compliance and risk, and IAM business systems analysis. Open to federal contractor, enterprise, and consulting environments.</p>
     <div class="contact-grid">
       <div class="contact-card">
         <div class="contact-card-label">Email</div>
